@@ -1,0 +1,140 @@
+{
+  "id": "thinking",
+  "emoji": "🧠",
+  "label": {
+    "en": "Better Thinking",
+    "zh": "思维认知"
+  },
+  "base": [
+    {
+      "en": "Thinking about thinking",
+      "zh": "元认知"
+    },
+    {
+      "en": "First principles",
+      "zh": "第一性原理"
+    },
+    {
+      "en": "Second-order thinking",
+      "zh": "二阶思维"
+    },
+    {
+      "en": "Inversion",
+      "zh": "反过来想"
+    },
+    {
+      "en": "Occam's razor",
+      "zh": "奥卡姆剃刀"
+    },
+    {
+      "en": "Hanlon's razor",
+      "zh": "汉隆剃刀"
+    },
+    {
+      "en": "The map is not the territory",
+      "zh": "地图不是疆域"
+    },
+    {
+      "en": "Circle of competence",
+      "zh": "能力圈"
+    },
+    {
+      "en": "Confirmation bias",
+      "zh": "确认偏误"
+    },
+    {
+      "en": "Dunning-Kruger",
+      "zh": "达克效应"
+    },
+    {
+      "en": "Base-rate thinking",
+      "zh": "基础概率"
+    },
+    {
+      "en": "Falsifiability",
+      "zh": "可证伪性"
+    },
+    {
+      "en": "Steel-manning",
+      "zh": "钢人论证"
+    },
+    {
+      "en": "Epistemic humility",
+      "zh": "认知谦逊"
+    },
+    {
+      "en": "Strong opinions, loosely held",
+      "zh": "坚定主张，松动持有"
+    },
+    {
+      "en": "Pre-mortem",
+      "zh": "事前验尸"
+    },
+    {
+      "en": "Decision journal",
+      "zh": "决策日志"
+    },
+    {
+      "en": "Assumption audit",
+      "zh": "假设审查"
+    },
+    {
+      "en": "The story you tell yourself",
+      "zh": "你给自己讲的故事"
+    },
+    {
+      "en": "Rumination vs reflection",
+      "zh": "反刍与反思"
+    },
+    {
+      "en": "Growth vs fixed mindset",
+      "zh": "成长型与固定型思维"
+    },
+    {
+      "en": "Deliberate practice",
+      "zh": "刻意练习"
+    },
+    {
+      "en": "Input diet",
+      "zh": "信息摄入"
+    },
+    {
+      "en": "Your model of other people",
+      "zh": "你对他人的模型"
+    }
+  ],
+  "extra": {
+    "singapore": [
+      "Meritocracy and self-belief",
+      "Kiasu as a mental model",
+      "PSLE and the single-path mindset",
+      "Grade-based self-worth",
+      "Bilingual inner voice",
+      "Chinese vs English thinking",
+      "Singlish and how we argue",
+      "NS hierarchy vs flat thinking",
+      "Efficiency culture vs deep work",
+      "Chope culture as game theory",
+      "Copy-paste revision",
+      "Sleep-deprived decisions",
+      "Leasehold thinking: 99 years vs now"
+    ],
+    "china": [
+      "复盘",
+      "认知升级",
+      "底层逻辑",
+      "信息茧房",
+      "标准答案思维",
+      "考试思维",
+      "面子与真相",
+      "人情逻辑",
+      "钝感力",
+      "内卷式思考",
+      "知识付费焦虑",
+      "听书不等于读书",
+      "悟性",
+      "格局",
+      "自我PUA"
+    ]
+  }
+}
